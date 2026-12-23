@@ -1,0 +1,277 @@
+Every file in this site, by folder. Compare it with your GitHub repository to see what has uploaded.
+
+ROOT FILES (4): index.html, README.md, SITE-GUIDE.md, UPLOAD-GUIDE.md  (+ FILE-LIST.txt)
+
+== books/  (7 files)
+   oks/a-good-girl-s-guide-to-murder.jpg
+   oks/a-little-life.jpg
+   oks/pride-and-prejudice.jpg
+   oks/the-invisible-man.jpg
+   oks/the-psychology-of-money.jpg
+   oks/the-silent-patient.jpg
+   oks/the-subtle-art-of-not-giving-a-f-ck.jpg
+
+== documents/  (1 files)
+   cuments/Nivisha-Kapoor-Resume.pdf
+
+== images-indigo-paints/  (70 files)
+   ages-indigo-paints/cover.jpg
+   ages-indigo-paints/day-1-slide-01.jpg
+   ages-indigo-paints/day-1-slide-02.jpg
+   ages-indigo-paints/day-1-slide-03.jpg
+   ages-indigo-paints/day-1-slide-04.jpg
+   ages-indigo-paints/day-1-slide-05.jpg
+   ages-indigo-paints/day-1-slide-06.jpg
+   ages-indigo-paints/day-1-slide-07.jpg
+   ages-indigo-paints/day-1-slide-08.jpg
+   ages-indigo-paints/day-1-slide-09.jpg
+   ages-indigo-paints/day-1-slide-10.jpg
+   ages-indigo-paints/day-1-slide-11.jpg
+   ages-indigo-paints/day-1-slide-12.jpg
+   ages-indigo-paints/day-1-slide-13.jpg
+   ages-indigo-paints/day-1-slide-14.jpg
+   ages-indigo-paints/day-1-slide-15.jpg
+   ages-indigo-paints/day-2-slide-01.jpg
+   ages-indigo-paints/day-2-slide-02.jpg
+   ages-indigo-paints/day-2-slide-03.jpg
+   ages-indigo-paints/day-2-slide-04.jpg
+   ages-indigo-paints/day-2-slide-05.jpg
+   ages-indigo-paints/day-2-slide-06.jpg
+   ages-indigo-paints/day-2-slide-07.jpg
+   ages-indigo-paints/day-2-slide-08.jpg
+   ages-indigo-paints/day-2-slide-09.jpg
+   ages-indigo-paints/day-2-slide-10.jpg
+   ages-indigo-paints/day-2-slide-11.jpg
+   ages-indigo-paints/day-2-slide-12.jpg
+   ages-indigo-paints/day-2-slide-13.jpg
+   ages-indigo-paints/day-2-slide-14.jpg
+   ages-indigo-paints/day-2-slide-15.jpg
+   ages-indigo-paints/day-2-slide-16.jpg
+   ages-indigo-paints/day-2-slide-17.jpg
+   ages-indigo-paints/day-2-slide-18.jpg
+   ages-indigo-paints/day-2-slide-19.jpg
+   ages-indigo-paints/day-2-slide-20.jpg
+   ages-indigo-paints/day-2-slide-21.jpg
+   ages-indigo-paints/day-2-slide-22.jpg
+   ages-indigo-paints/day-2-slide-23.jpg
+   ages-indigo-paints/day-2-slide-24.jpg
+   ages-indigo-paints/day-2-slide-25.jpg
+   ages-indigo-paints/day-2-slide-26.jpg
+   ages-indigo-paints/day-3-slide-01.jpg
+   ages-indigo-paints/day-3-slide-02.jpg
+   ages-indigo-paints/day-3-slide-03.jpg
+   ages-indigo-paints/day-3-slide-04.jpg
+   ages-indigo-paints/day-3-slide-05.jpg
+   ages-indigo-paints/day-3-slide-06.jpg
+   ages-indigo-paints/day-3-slide-07.jpg
+   ages-indigo-paints/day-3-slide-08.jpg
+   ages-indigo-paints/day-3-slide-09.jpg
+   ages-indigo-paints/day-3-slide-10.jpg
+   ages-indigo-paints/day-3-slide-11.jpg
+   ages-indigo-paints/day-3-slide-12.jpg
+   ages-indigo-paints/day-3-slide-13.jpg
+   ages-indigo-paints/day-3-slide-14.jpg
+   ages-indigo-paints/day-3-slide-15.jpg
+   ages-indigo-paints/day-3-slide-16.jpg
+   ages-indigo-paints/day-3-slide-17.jpg
+   ages-indigo-paints/day-3-slide-18.jpg
+   ages-indigo-paints/day-3-slide-19.jpg
+   ages-indigo-paints/day-3-slide-20.jpg
+   ages-indigo-paints/day-3-slide-21.jpg
+   ages-indigo-paints/day-3-slide-22.jpg
+   ages-indigo-paints/day-3-slide-23.jpg
+   ages-indigo-paints/day-3-slide-24.jpg
+   ages-indigo-paints/day-3-slide-25.jpg
+   ages-indigo-paints/day-3-slide-26.jpg
+   ages-indigo-paints/day-3-slide-27.jpg
+   ages-indigo-paints/day-3-slide-28.jpg
+
+== images-khanna-jewellers/  (57 files)
+   ages-khanna-jewellers/cover.jpg
+   ages-khanna-jewellers/slide-01.jpg
+   ages-khanna-jewellers/slide-02.jpg
+   ages-khanna-jewellers/slide-03.jpg
+   ages-khanna-jewellers/slide-04.jpg
+   ages-khanna-jewellers/slide-05.jpg
+   ages-khanna-jewellers/slide-06.jpg
+   ages-khanna-jewellers/slide-07.jpg
+   ages-khanna-jewellers/slide-08.jpg
+   ages-khanna-jewellers/slide-09.jpg
+   ages-khanna-jewellers/slide-10.jpg
+   ages-khanna-jewellers/slide-11.jpg
+   ages-khanna-jewellers/slide-12.jpg
+   ages-khanna-jewellers/slide-13.jpg
+   ages-khanna-jewellers/slide-14.jpg
+   ages-khanna-jewellers/slide-15.jpg
+   ages-khanna-jewellers/slide-16.jpg
+   ages-khanna-jewellers/slide-17.jpg
+   ages-khanna-jewellers/slide-18.jpg
+   ages-khanna-jewellers/slide-19.jpg
+   ages-khanna-jewellers/slide-20.jpg
+   ages-khanna-jewellers/slide-21.jpg
+   ages-khanna-jewellers/slide-22.jpg
+   ages-khanna-jewellers/slide-23.jpg
+   ages-khanna-jewellers/slide-24.jpg
+   ages-khanna-jewellers/slide-25.jpg
+   ages-khanna-jewellers/slide-26.jpg
+   ages-khanna-jewellers/slide-27.jpg
+   ages-khanna-jewellers/slide-28.jpg
+   ages-khanna-jewellers/slide-29.jpg
+   ages-khanna-jewellers/slide-30.jpg
+   ages-khanna-jewellers/slide-31.jpg
+   ages-khanna-jewellers/slide-32.jpg
+   ages-khanna-jewellers/slide-33.jpg
+   ages-khanna-jewellers/slide-34.jpg
+   ages-khanna-jewellers/slide-35.jpg
+   ages-khanna-jewellers/slide-36.jpg
+   ages-khanna-jewellers/slide-37.jpg
+   ages-khanna-jewellers/slide-38.jpg
+   ages-khanna-jewellers/slide-39.jpg
+   ages-khanna-jewellers/slide-40.jpg
+   ages-khanna-jewellers/slide-41.jpg
+   ages-khanna-jewellers/slide-42.jpg
+   ages-khanna-jewellers/slide-43.jpg
+   ages-khanna-jewellers/slide-44.jpg
+   ages-khanna-jewellers/slide-45.jpg
+   ages-khanna-jewellers/slide-46.jpg
+   ages-khanna-jewellers/slide-47.jpg
+   ages-khanna-jewellers/slide-48.jpg
+   ages-khanna-jewellers/slide-49.jpg
+   ages-khanna-jewellers/slide-50.jpg
+   ages-khanna-jewellers/slide-51.jpg
+   ages-khanna-jewellers/slide-52.jpg
+   ages-khanna-jewellers/slide-53.jpg
+   ages-khanna-jewellers/slide-54.jpg
+   ages-khanna-jewellers/slide-55.jpg
+   ages-khanna-jewellers/slide-56.jpg
+
+== images-moods/  (35 files)
+   ages-moods/cover.jpg
+   ages-moods/slide-01.jpg
+   ages-moods/slide-02.jpg
+   ages-moods/slide-03.jpg
+   ages-moods/slide-04.jpg
+   ages-moods/slide-05.jpg
+   ages-moods/slide-06.jpg
+   ages-moods/slide-07.jpg
+   ages-moods/slide-08.jpg
+   ages-moods/slide-09.jpg
+   ages-moods/slide-10.jpg
+   ages-moods/slide-11.jpg
+   ages-moods/slide-12.jpg
+   ages-moods/slide-13.jpg
+   ages-moods/slide-14.jpg
+   ages-moods/slide-15.jpg
+   ages-moods/slide-16.jpg
+   ages-moods/slide-17.jpg
+   ages-moods/slide-18.jpg
+   ages-moods/slide-19.jpg
+   ages-moods/slide-20.jpg
+   ages-moods/slide-21.jpg
+   ages-moods/slide-22.jpg
+   ages-moods/slide-23.jpg
+   ages-moods/slide-24.jpg
+   ages-moods/slide-25.jpg
+   ages-moods/slide-26.jpg
+   ages-moods/slide-27.jpg
+   ages-moods/slide-28.jpg
+   ages-moods/slide-29.jpg
+   ages-moods/slide-30.jpg
+   ages-moods/slide-31.jpg
+   ages-moods/slide-32.jpg
+   ages-moods/slide-33.jpg
+   ages-moods/slide-34.jpg
+
+== images-revolt/  (47 files)
+   ages-revolt/cover.jpg
+   ages-revolt/slide-01.jpg
+   ages-revolt/slide-02.jpg
+   ages-revolt/slide-03.jpg
+   ages-revolt/slide-04.jpg
+   ages-revolt/slide-05.jpg
+   ages-revolt/slide-06.jpg
+   ages-revolt/slide-07.jpg
+   ages-revolt/slide-08.jpg
+   ages-revolt/slide-09.jpg
+   ages-revolt/slide-10.jpg
+   ages-revolt/slide-11.jpg
+   ages-revolt/slide-12.jpg
+   ages-revolt/slide-13.jpg
+   ages-revolt/slide-14.jpg
+   ages-revolt/slide-15.jpg
+   ages-revolt/slide-16.jpg
+   ages-revolt/slide-17.jpg
+   ages-revolt/slide-18.jpg
+   ages-revolt/slide-19.jpg
+   ages-revolt/slide-20.jpg
+   ages-revolt/slide-21.jpg
+   ages-revolt/slide-22.jpg
+   ages-revolt/slide-23.jpg
+   ages-revolt/slide-24.jpg
+   ages-revolt/slide-25.jpg
+   ages-revolt/slide-26.jpg
+   ages-revolt/slide-27.jpg
+   ages-revolt/slide-28.jpg
+   ages-revolt/slide-29.jpg
+   ages-revolt/slide-30.jpg
+   ages-revolt/slide-31.jpg
+   ages-revolt/slide-32.jpg
+   ages-revolt/slide-33.jpg
+   ages-revolt/slide-34.jpg
+   ages-revolt/slide-35.jpg
+   ages-revolt/slide-36.jpg
+   ages-revolt/slide-37.jpg
+   ages-revolt/slide-38.jpg
+   ages-revolt/slide-39.jpg
+   ages-revolt/slide-40.jpg
+   ages-revolt/slide-41.jpg
+   ages-revolt/slide-42.jpg
+   ages-revolt/slide-43.jpg
+   ages-revolt/slide-44.jpg
+   ages-revolt/slide-45.jpg
+   ages-revolt/slide-46.jpg
+
+== images-site/  (6 files)
+   ages-site/about-photo-2.jpg
+   ages-site/about-photo-3.jpg
+   ages-site/contact-photo.jpg
+   ages-site/hero-photo.jpg
+   ages-site/ogilvy-photo.jpg
+   ages-site/page-background.jpg
+
+== images-sketches/  (7 files)
+   ages-sketches/sketch-01.jpg
+   ages-sketches/sketch-02.jpg
+   ages-sketches/sketch-03.jpg
+   ages-sketches/sketch-04.jpg
+   ages-sketches/sketch-05.jpg
+   ages-sketches/sketch-06.jpg
+   ages-sketches/sketch-07.jpg
+
+== images-snapshots/  (11 files)
+   ages-snapshots/snapshot-01.jpg
+   ages-snapshots/snapshot-02.jpg
+   ages-snapshots/snapshot-03.jpg
+   ages-snapshots/snapshot-04.jpg
+   ages-snapshots/snapshot-05.jpg
+   ages-snapshots/snapshot-06.jpg
+   ages-snapshots/snapshot-07.jpg
+   ages-snapshots/snapshot-08.jpg
+   ages-snapshots/snapshot-09.jpg
+   ages-snapshots/snapshot-10.jpg
+   ages-snapshots/snapshot-11.jpg
+
+== scripts/  (6 files)
+   ripts/creative.js
+   ripts/enhance.js
+   ripts/script-2.js
+   ripts/script-3.js
+   ripts/script-4.js
+   ripts/script.js
+
+== styles/  (4 files)
+   yles/creative.css
+   yles/refine.css
+   yles/style-2.css
+   yles/style.css
+
